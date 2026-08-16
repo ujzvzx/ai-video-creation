@@ -113,6 +113,19 @@ Marketing-focused AI video platform converting long-form content into short soci
 
 **Getting Started:** Free trial with watermarked exports; Standard plan from $23 monthly removes branding and increases video limits
 
+## **[videos.social](https://videos.social/?utm_source=ujzvzx-ai-video-creation&utm_medium=directory&utm_campaign=listing-wave-d)**
+
+Editable faceless video from blogs, PDFs, and prompts. Start free — 1 render included.
+
+**Official Website:** [videos.social](https://videos.social/?utm_source=ujzvzx-ai-video-creation&utm_medium=directory&utm_campaign=listing-wave-d)
+
+- Turns blogs, PDFs, or prompts into an editable script, scenes, and voiceover instead of a locked one-shot render
+- Built for creators and marketers who need short social video from long-form content
+- **Why Choose This:** One free render to check the export before buying. Packs from $10. 1 credit = 1 render — no hidden credit math
+**Ideal For:** Content marketers and faceless-channel creators converting blogs and PDFs into short video
+
+**Getting Started:** Start free — 1 render included; credit packs from $10
+
 ## **[Elai.io](https://elai.io)**
 
 Business-oriented AI video platform offering 25% partnership revenue, 80+ avatar library, and specialized features for e-learning and corporate communication.
